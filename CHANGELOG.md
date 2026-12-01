@@ -37,6 +37,45 @@
 
 
 
+## [3.0.2](https://github.com/vinayakkulkarni/v-spotlight/compare/v3.0.1...v3.0.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump github/codeql-action ([#1285](https://github.com/vinayakkulkarni/v-spotlight/issues/1285)) ([9260f5e](https://github.com/vinayakkulkarni/v-spotlight/commit/9260f5e7378abe194a1605dffa8034ecc5e26769))
+* **deps:** bump github/codeql-action ([#1289](https://github.com/vinayakkulkarni/v-spotlight/issues/1289)) ([76373c2](https://github.com/vinayakkulkarni/v-spotlight/commit/76373c203984c1ce7b500e5a01fb12df2517ac18))
+* **deps:** bump glob from 13.0.6 to 13.0.7 ([#1291](https://github.com/vinayakkulkarni/v-spotlight/issues/1291)) ([74abd14](https://github.com/vinayakkulkarni/v-spotlight/commit/74abd14ad87418b8e9c10f52e9effa7a0f27d9bb))
+* **deps:** bump the actions-minor group across 1 directory with 2 updates ([#1270](https://github.com/vinayakkulkarni/v-spotlight/issues/1270)) ([e1b3e56](https://github.com/vinayakkulkarni/v-spotlight/commit/e1b3e563a1500a965fd1be639b594594e157f9fc))
+* **deps:** bump vue ([#1269](https://github.com/vinayakkulkarni/v-spotlight/issues/1269)) ([741958c](https://github.com/vinayakkulkarni/v-spotlight/commit/741958ce84fefa1ba4456f23662b7124954bbb5d))
+* **deps:** bump vue ([#1284](https://github.com/vinayakkulkarni/v-spotlight/issues/1284)) ([4dd26a1](https://github.com/vinayakkulkarni/v-spotlight/commit/4dd26a106c8ac090581a5f538bc909c07dcf0703))
+* **deps:** bump vue in /example in the npm-production group ([#1271](https://github.com/vinayakkulkarni/v-spotlight/issues/1271)) ([4a5ecfa](https://github.com/vinayakkulkarni/v-spotlight/commit/4a5ecfaeae3d4134f869924672c90b86746d8453))
+* **deps:** bump vue in /example in the npm-production group ([#1283](https://github.com/vinayakkulkarni/v-spotlight/issues/1283)) ([cc311d7](https://github.com/vinayakkulkarni/v-spotlight/commit/cc311d7a40fee5a729ab019e3895c01bd413005c))
+
+
+### Miscellaneous
+
+* **deps-dev:** bump lint-staged ([#1286](https://github.com/vinayakkulkarni/v-spotlight/issues/1286)) ([ce5f0a2](https://github.com/vinayakkulkarni/v-spotlight/commit/ce5f0a23b5a1dfb22da35891199d72a6a79d5107))
+* **deps-dev:** bump the npm-development group ([#1268](https://github.com/vinayakkulkarni/v-spotlight/issues/1268)) ([52165a6](https://github.com/vinayakkulkarni/v-spotlight/commit/52165a6089c9c1e3f4382c73851444fdef486445))
+* **deps-dev:** bump the npm-development group across 1 directory with 4 updates ([#1288](https://github.com/vinayakkulkarni/v-spotlight/issues/1288)) ([982ad6c](https://github.com/vinayakkulkarni/v-spotlight/commit/982ad6c5064b53bb90292041b8a9f62c97b32ea4))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1264](https://github.com/vinayakkulkarni/v-spotlight/issues/1264)) ([6069aa4](https://github.com/vinayakkulkarni/v-spotlight/commit/6069aa4a0568eb8c365f621c7a97076a29536342))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1279](https://github.com/vinayakkulkarni/v-spotlight/issues/1279)) ([0baf809](https://github.com/vinayakkulkarni/v-spotlight/commit/0baf8098016f536a23839783ad7e48118f86efbd))
+* **deps-dev:** bump the npm-development group with 2 updates ([#1281](https://github.com/vinayakkulkarni/v-spotlight/issues/1281)) ([d50aeb6](https://github.com/vinayakkulkarni/v-spotlight/commit/d50aeb6cb6f9604b888425e83d14e88970bdcba6))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1272](https://github.com/vinayakkulkarni/v-spotlight/issues/1272)) ([1c46880](https://github.com/vinayakkulkarni/v-spotlight/commit/1c468809d6a043993b0e210d7a95835d008b10c7))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1275](https://github.com/vinayakkulkarni/v-spotlight/issues/1275)) ([de77953](https://github.com/vinayakkulkarni/v-spotlight/commit/de77953a15dba2cb14c689c5d19d242b592f75b7))
+* **deps-dev:** bump the npm-development group with 3 updates ([#1292](https://github.com/vinayakkulkarni/v-spotlight/issues/1292)) ([53e7bcf](https://github.com/vinayakkulkarni/v-spotlight/commit/53e7bcf9af083a9bda7cbf360e7f7fb1170a0536))
+* **deps-dev:** bump the npm-development group with 4 updates ([#1263](https://github.com/vinayakkulkarni/v-spotlight/issues/1263)) ([bf29deb](https://github.com/vinayakkulkarni/v-spotlight/commit/bf29deb1e401c6adc83d9b6373885069a612c653))
+* **deps-dev:** bump the npm-development group with 4 updates ([#1276](https://github.com/vinayakkulkarni/v-spotlight/issues/1276)) ([2ce600e](https://github.com/vinayakkulkarni/v-spotlight/commit/2ce600e55d1fd54e4b199dd07d5a08691fc99f72))
+* **deps-dev:** bump the npm-development group with 6 updates ([#1267](https://github.com/vinayakkulkarni/v-spotlight/issues/1267)) ([3b42780](https://github.com/vinayakkulkarni/v-spotlight/commit/3b427806638b929de92b8436a8bea9334556dfc9))
+* **deps-dev:** bump vite in /example in the npm-development group ([#1274](https://github.com/vinayakkulkarni/v-spotlight/issues/1274)) ([2ee1e5e](https://github.com/vinayakkulkarni/v-spotlight/commit/2ee1e5e63e238a379d2f3a8f58c6e81daad78d18))
+* **deps-dev:** bump vite in /example in the npm-development group ([#1287](https://github.com/vinayakkulkarni/v-spotlight/issues/1287)) ([a203ea4](https://github.com/vinayakkulkarni/v-spotlight/commit/a203ea444e7c8e4619d16926634aa2a1c8dad0e9))
+* **deps-dev:** bump vue-tsc in /example in the npm-development group ([#1265](https://github.com/vinayakkulkarni/v-spotlight/issues/1265)) ([4c26b64](https://github.com/vinayakkulkarni/v-spotlight/commit/4c26b64111f6a84d3c4f62198c8f3882006ad7c0))
+* **deps-dev:** bump wrangler ([#1261](https://github.com/vinayakkulkarni/v-spotlight/issues/1261)) ([69b5482](https://github.com/vinayakkulkarni/v-spotlight/commit/69b54829e2182d8612aea53f3c5d699e41169972))
+* **deps-dev:** bump wrangler ([#1266](https://github.com/vinayakkulkarni/v-spotlight/issues/1266)) ([6405be6](https://github.com/vinayakkulkarni/v-spotlight/commit/6405be6bf70729309818bacb419233eb48248fed))
+* **deps-dev:** bump wrangler ([#1278](https://github.com/vinayakkulkarni/v-spotlight/issues/1278)) ([931991f](https://github.com/vinayakkulkarni/v-spotlight/commit/931991f2dcc9483ffa04f176446c440facdbc4a8))
+* **deps-dev:** bump wrangler ([#1280](https://github.com/vinayakkulkarni/v-spotlight/issues/1280)) ([cf8cb81](https://github.com/vinayakkulkarni/v-spotlight/commit/cf8cb812f0eed7d8f5b6f81abe091ce5f0526113))
+* **deps-dev:** bump wrangler ([#1282](https://github.com/vinayakkulkarni/v-spotlight/issues/1282)) ([55658f6](https://github.com/vinayakkulkarni/v-spotlight/commit/55658f6c0c266f087db1f993f7b10a60b320c558))
+* **deps-dev:** bump wrangler ([#1290](https://github.com/vinayakkulkarni/v-spotlight/issues/1290)) ([d9b999b](https://github.com/vinayakkulkarni/v-spotlight/commit/d9b999b0202fd12c57b1024b49c62718d6dd280b))
+
 ## [3.0.1](https://github.com/vinayakkulkarni/v-spotlight/compare/v3.0.0...v3.0.1) (2026-10-28)
 
 
